@@ -10,7 +10,7 @@ resolution-markers = [
 
 [[package]]
 name = "apprise"
-version = "2.1.0"
+version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -23,9 +23,9 @@ dependencies = [
     { name = "tzdata", marker = "sys_platform == 'win32'" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/56/ab/5dbbbdd190fc0a3b36e7b2a1aa2bca22b662b6cf2287c329b0e2acfbd026/apprise-2.1.0.tar.gz", hash = "sha256:7eb453b31f37e6b24499b48320bf9d325038bbb1216e24ea7baaf73b062341c5", size = 3482735, upload-time = "2026-10-24T19:33:19.99Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/d0/caa259bd0348642ac28a09a194b38c2f79fa196542f35da4695941f99e36/apprise-2.5.0.tar.gz", hash = "sha256:e7c402ddb000ad06ec35a1859bb2a25dfe63a3fc202237b059f070f8a7b15de1", size = 4460944, upload-time = "2026-12-31T01:04:31.166Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/8a/61c171d579df71583a76ac86d38814bce0aa615099d09a72888f36ff0c92/apprise-2.1.0-py3-none-any.whl", hash = "sha256:f743f4bc81dc5a68bddab53d420071b45541630dfea8c907a5e8b2b38555c681", size = 2563954, upload-time = "2026-10-24T19:33:17.827Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/49/c6508d36d067df891a5d76ec7011ba1820468bd0383f25f197357b018e7d/apprise-2.5.0-py3-none-any.whl", hash = "sha256:e7fa09439621c582dc0be4d32992673c2e4c10d017b6cc8d302571517078da69", size = 3192811, upload-time = "2026-12-31T01:04:28.625Z" },
 ]
 
 [[package]]
@@ -971,7 +971,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "apprise", specifier = ">=2.1.0,<2.2.0" },
+    { name = "apprise", specifier = ">=2.5.0,<2.6.0" },
     { name = "humanize", specifier = ">=4.12.1,<5.0.0" },
     { name = "loguru", specifier = ">=0.7.2,<0.8.0" },
     { name = "pyyaml", specifier = ">=6.0,<7.0" },
