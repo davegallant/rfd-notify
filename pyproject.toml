@@ -8,7 +8,7 @@ requires-python = ">=3.10"
 dependencies = [
     "requests>=2.33.0,<3.0.0",
     "pyyaml>=6.0,<7.0",
-    "loguru>=0.7.2,<0.8.0",
+    "loguru>=0.8.0,<0.9.0",
     "apprise>=2.5.0,<2.6.0",
     "humanize>=4.12.1,<5.0.0",
 ]
